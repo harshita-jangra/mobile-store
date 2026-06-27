@@ -1,0 +1,33 @@
+<h1>Mobile Store</h1>
+
+<a href="/add">Add Mobile</a>
+
+<hr>
+
+<% mobiles.forEach(function(m){ %>
+
+Brand : <%= m.brand %><br>
+Model : <%= m.model %><br>
+RAM : <%= m.ram %><br>
+Storage : <%= m.storage %><br>
+Price : <%= m.price %>
+<a href="/delete/<%= m._id %>">Delete</a>
+
+<hr>
+
+<% }) %>
+
+
+
+
+<form action="/search">
+
+<input type="text" name="brand" placeholder="Search Brand">
+
+<button>Search</button>
+
+</form>
+
+<br>
+
+
